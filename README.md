@@ -1,4 +1,4 @@
-# Storage Estimator
+# Storage Estimator - Main Version
 
 ## Purpose
 Calculates total storage size in megabytes (MB) and gigabytes (GB) and estimates ideal file transfer times in seconds and minutes based on number of files, average file size,
