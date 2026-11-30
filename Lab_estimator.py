@@ -5,6 +5,9 @@ average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 download_speed_mbps = float(input("Enter download speed in Mbps: "))
 
+if upload_speed_mbps <= 0 or download_speed_mbps <= 0:
+    raise ValueError("Upload and download speeds must be greater than 0.")
+
 # Calculate storage in MB/GB and convert MB to megabits (1 Byte = 8 bits)
 total_mb = file_count * average_size_mb
 total_gb = total_mb / 1024
